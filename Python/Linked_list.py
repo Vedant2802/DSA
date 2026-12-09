@@ -19,7 +19,32 @@ class Node:
 # insert
 
 
-curr = head
-new_node = Node(15)
-new_node.next = curr.next
-curr.next = new_node
+# curr = head
+# new_node = Node(15)
+# new_node.next = curr.next
+# curr.next = new_node
+
+# Insert a new node
+
+new_node = Node()
+
+if head == null:
+    head = new_node
+else:
+    new_node.next = head.next
+    head.next = new_node
+
+# Insert at beginning
+
+new_node = Node()
+
+if head == null:
+    head = new_node
+else:
+    new_node.next = head
+    head = new_node
+
+
+# DLL lists
+
+
